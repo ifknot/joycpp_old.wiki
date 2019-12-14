@@ -1,4 +1,4 @@
-joycpp is an, as yet, incomplete implementation of the Joy programming language as an interactive command line interpretor.
+joycpp is an, as yet, incomplete implementation of the Joy programming language as an interactive command line interpreter.
 
 joycpp uses a token stack and 3 associative array dictionaries of functions that operate on that stack. 
 
