@@ -1,10 +1,13 @@
 joycpp is an, as yet, incomplete implementation of the Joy programming language as an interactive command line interpreter.
 
-joycpp eschews the usual linked list implementation in favour of a stack of tokens and 3 associative array dictionaries of functions that operate on that stack. 
+joycpp eschews the usual linked list implementation in favour of a stack of tokens and associative array dictionaries of functions that operate on that stack - this approach obviates the need for a garbage collector present in linked list implementations.
 
-The 3 dictionaries consist of: Joy language functions written in C++, Joy language functions written in Joy, and Joy user functions written in Joy.
-
-There is also a 4th  dictionary of utility commands that can be used to manage the 3 function dictionaries and the interpreter environment itself.
+At the moment the dictionaries consist of: 
++ Joy Context Free Grammar functions written in C++
++ Joy Regular Grammars functions written in C++
++ Joy Regular Grammars written in Joy
++ Joy user functions written in Joy.
++ Environment utility commands.
 
 Commands:
 
